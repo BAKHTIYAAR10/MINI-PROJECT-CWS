@@ -1,0 +1,840 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sportify | Move Without Limits</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="text-dark" style="background-color:#F4F2EC;color:#141414;">
+  <!-- Announcement bar -->
+  <div class="bg-dark text-white text-center py-2 small fw-semibold">
+    FREE SHIPPING ON ORDERS OVER ₹999 <span style="color:#D9FF43;" class="mx-2">✦</span> MADE FOR EVERY PLAYER
+  </div>
+
+  <!-- Navigation -->
+  <header class="border-bottom" style="background-color:#F4F2EC;border-color:#D6D3CA !important;">
+    <nav class="navbar navbar-expand-lg container py-3">
+      <a class="navbar-brand fw-bold fs-3 text-dark" href="#home">SPORTI<span style="color:#2535E8;">FY</span><span style="color:#D9FF43;-webkit-text-stroke:1px #141414;">.</span></a>
+      <div class="navbar-nav ms-auto flex-row flex-wrap gap-2 gap-lg-4 align-items-center">
+        <a class="nav-link fw-semibold" href="#home">HOME</a>
+        <a class="nav-link fw-semibold" href="#sports">SPORTS</a>
+        <a class="nav-link fw-semibold" href="#shop">SHOP</a>
+        <a class="nav-link fw-semibold" href="#collections">COLLECTIONS</a>
+        <a class="nav-link fw-semibold" href="#delivery">DELIVERY</a>
+      </div>
+      <div class="d-flex align-items-center gap-2 ms-lg-3 mt-2 mt-lg-0">
+        <button class="btn btn-outline-dark btn-sm rounded-0" type="button" data-bs-toggle="modal" data-bs-target="#signupModal">SIGN UP</button>
+        <button class="btn btn-dark btn-sm rounded-0" type="button" data-bs-toggle="modal" data-bs-target="#cartModal">CART (<span id="cartCount">0</span>)</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="home">
+    <!-- Hero -->
+    <section class="container-fluid px-0">
+      <div class="ratio ratio-21x9 position-relative bg-dark">
+        <img src="https://images.unsplash.com/photo-1509833903111-9cb142f644e4?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&q=90&w=1800" class="w-100 h-100 object-fit-cover opacity-75" alt="Runner training outdoors">
+        <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center">
+          <div class="container text-white py-4">
+            <p class="fw-bold text-uppercase small mb-3" style="color:#D9FF43;">MOVE WITHOUT LIMITS</p>
+            <h1 class="display-1 fw-bold text-uppercase lh-1">Built for your<br><span style="color:#D9FF43;">next move.</span></h1>
+            <p class="lead col-lg-6">India plays every game. Find performance gear for the pitch, court, crease and every move in between.</p>
+            <a href="#shop" class="btn btn-lg rounded-0 fw-bold mt-2" style="background-color:#D9FF43;border-color:#D9FF43;color:#141414;">SHOP ALL SPORTS →</a>
+            <a href="#collections" class="btn btn-outline-light btn-lg rounded-0 mt-2 ms-2">EXPLORE CAMPAIGN →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand values strip -->
+    <section class="py-3 overflow-hidden" style="background-color:#D9FF43;color:#141414;">
+      <div class="container text-center fw-bold fs-4">
+        PLAY BOLD <span class="mx-3">✦</span> MOVE FREE <span class="mx-3">✦</span> GO FURTHER <span class="mx-3">✦</span> KHELO DIL SE
+      </div>
+    </section>
+
+    <!-- Sports categories -->
+    <section class="container py-5 my-lg-4" id="sports">
+      <div class="d-flex flex-wrap justify-content-between align-items-end mb-4">
+        <div>
+          <p class="fw-bold text-uppercase small mb-2" style="color:#2535E8;">CHOOSE YOUR GAME</p>
+          <h2 class="display-5 fw-bold">Made for how India plays.</h2>
+        </div>
+      </div>
+      <div class="row row-cols-2 row-cols-md-3 row-cols-xl-5 g-3">
+        <div class="col">
+          <a href="#shop" class="card h-100 text-bg-dark text-decoration-none rounded-0 border-0 overflow-hidden" style="height:280px !important;">
+            <img src="https://images.unsplash.com/photo-1691755386166-dd14b8633098?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=1200" class="card-img rounded-0 position-absolute top-0 start-0 w-100 h-100 object-fit-cover" alt="Football" loading="lazy">
+            <div class="card-img-overlay d-flex flex-column justify-content-end bg-dark bg-opacity-50">
+              <p class="small mb-1">Balls · studs · shin pads · goalkeeper</p>
+              <h3 class="h4 fw-bold mb-1">Football</h3>
+              <span class="small fw-bold">SHOP THE SPORT →</span>
+            </div>
+          </a>
+        </div>
+        <div class="col">
+          <a href="#shop" class="card h-100 text-bg-dark text-decoration-none rounded-0 border-0 overflow-hidden" style="height:280px !important;">
+            <img src="https://images.unsplash.com/photo-1593341646782-e0b495cff86d?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=1200" class="card-img rounded-0 position-absolute top-0 start-0 w-100 h-100 object-fit-cover" alt="Cricket" loading="lazy">
+            <div class="card-img-overlay d-flex flex-column justify-content-end bg-dark bg-opacity-50">
+              <p class="small mb-1">Bats · balls · kits · stumps</p>
+              <h3 class="h4 fw-bold mb-1">Cricket</h3>
+              <span class="small fw-bold">SHOP THE SPORT →</span>
+            </div>
+          </a>
+        </div>
+        <div class="col">
+          <a href="#shop" class="card h-100 text-bg-dark text-decoration-none rounded-0 border-0 overflow-hidden" style="height:280px !important;">
+            <img src="https://images.unsplash.com/photo-1790351397926-8e9f1a2fb327?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=1200" class="card-img rounded-0 position-absolute top-0 start-0 w-100 h-100 object-fit-cover" alt="Basketball" loading="lazy">
+            <div class="card-img-overlay d-flex flex-column justify-content-end bg-dark bg-opacity-50">
+              <p class="small mb-1">Basketballs · hoops · shoes</p>
+              <h3 class="h4 fw-bold mb-1">Basketball</h3>
+              <span class="small fw-bold">SHOP THE SPORT →</span>
+            </div>
+          </a>
+        </div>
+        <div class="col">
+          <a href="#shop" class="card h-100 text-bg-dark text-decoration-none rounded-0 border-0 overflow-hidden" style="height:280px !important;">
+            <img src="https://images.unsplash.com/photo-1522040942177-269680274214?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=1200" class="card-img rounded-0 position-absolute top-0 start-0 w-100 h-100 object-fit-cover" alt="Running" loading="lazy">
+            <div class="card-img-overlay d-flex flex-column justify-content-end bg-dark bg-opacity-50">
+              <p class="small mb-1">Apparel · hydration · tech · night gear</p>
+              <h3 class="h4 fw-bold mb-1">Running</h3>
+              <span class="small fw-bold">SHOP THE SPORT →</span>
+            </div>
+          </a>
+        </div>
+        <div class="col">
+          <a href="#shop" class="card h-100 text-bg-dark text-decoration-none rounded-0 border-0 overflow-hidden" style="height:280px !important;">
+            <img src="https://images.unsplash.com/photo-1683758507025-6e74ad3ca1e5?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=1200" class="card-img rounded-0 position-absolute top-0 start-0 w-100 h-100 object-fit-cover" alt="Training" loading="lazy">
+            <div class="card-img-overlay d-flex flex-column justify-content-end bg-dark bg-opacity-50">
+              <p class="small mb-1">Weights · apparel · mats · gym bags</p>
+              <h3 class="h4 fw-bold mb-1">Training</h3>
+              <span class="small fw-bold">SHOP THE SPORT →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product shop -->
+    <section class="container py-5" id="shop">
+      <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+        <div>
+          <p class="fw-bold text-uppercase small mb-2" style="color:#2535E8;">FRESH FROM SPORTIFY</p>
+          <h2 class="display-5 fw-bold mb-0">Gear up. Stand out.</h2>
+        </div>
+        <a href="#shop" class="link-dark fw-bold text-uppercase">SHOP ALL GEAR →</a>
+      </div>
+      <div class="d-flex flex-wrap gap-2 mb-4">
+        <a href="#shop" class="btn btn-dark rounded-pill btn-sm">All gear</a>
+        <a href="#football" class="btn btn-outline-dark rounded-pill btn-sm">Football</a>
+        <a href="#cricket" class="btn btn-outline-dark rounded-pill btn-sm">Cricket</a>
+        <a href="#basketball" class="btn btn-outline-dark rounded-pill btn-sm">Basketball</a>
+        <a href="#running" class="btn btn-outline-dark rounded-pill btn-sm">Running</a>
+        <a href="#training" class="btn btn-outline-dark rounded-pill btn-sm">Training</a>
+      </div>
+      <div class="row row-cols-2 row-cols-md-3 row-cols-xl-4 g-3 g-lg-4">
+        <div class="col" id="running">
+          <article class="card h-100 border-0 rounded-0" style="background-color:#F4F2EC;">
+            <div class="position-relative ratio ratio-1x1 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1605523741177-cd660595c2cf?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="w-100 h-100 object-fit-cover rounded-0" alt="Velocity Run Pro" loading="lazy">
+            </div>
+            <div class="card-body px-2 d-flex flex-column">
+              <p class="small text-secondary mb-1">Running</p>
+              <h3 class="h6 fw-bold mb-1" style="min-height:2.6rem;">Velocity Run Pro</h3>
+              <p class="small text-secondary mb-2">Electric lime / Black</p>
+              <p class="fw-bold mb-0 mt-auto pt-2">₹8,999</p>
+            
+              <button type="button" class="btn btn-dark btn-sm rounded-0 w-100 mt-3 add-to-cart" data-name="Velocity Run Pro" data-price="8999">ADD TO CART +</button>
+            </div>
+          </article>
+        </div>
+        <div class="col" id="training">
+          <article class="card h-100 border-0 rounded-0" style="background-color:#F4F2EC;">
+            <div class="position-relative ratio ratio-1x1 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1605523741177-cd660595c2cf?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="w-100 h-100 object-fit-cover rounded-0" alt="AeroFlex Trainer" loading="lazy">
+            </div>
+            <div class="card-body px-2 d-flex flex-column">
+              <p class="small text-secondary mb-1">Training</p>
+              <h3 class="h6 fw-bold mb-1" style="min-height:2.6rem;">AeroFlex Trainer</h3>
+              <p class="small text-secondary mb-2">Midnight / Ice</p>
+              <p class="fw-bold mb-0 mt-auto pt-2">₹6,499<span class="text-secondary text-decoration-line-through ms-2">₹7,999</span></p>
+            
+              <button type="button" class="btn btn-dark btn-sm rounded-0 w-100 mt-3 add-to-cart" data-name="AeroFlex Trainer" data-price="6499">ADD TO CART +</button>
+            </div>
+          </article>
+        </div>
+        <div class="col" id="football">
+          <article class="card h-100 border-0 rounded-0" style="background-color:#F4F2EC;">
+            <div class="position-relative ratio ratio-1x1 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1590179400482-1fd88a562fc0?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="w-100 h-100 object-fit-cover rounded-0" alt="Strike Pro Match Football" loading="lazy">
+            </div>
+            <div class="card-body px-2 d-flex flex-column">
+              <p class="small text-secondary mb-1">Football</p>
+              <h3 class="h6 fw-bold mb-1" style="min-height:2.6rem;">Strike Pro Match Football</h3>
+              <p class="small text-secondary mb-2">FIFA quality · Size 5</p>
+              <p class="fw-bold mb-0 mt-auto pt-2">₹2,499</p>
+            
+              <button type="button" class="btn btn-dark btn-sm rounded-0 w-100 mt-3 add-to-cart" data-name="Strike Pro Match Football" data-price="2499">ADD TO CART +</button>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 border-0 rounded-0" style="background-color:#F4F2EC;">
+            <div class="position-relative ratio ratio-1x1 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1691755386166-dd14b8633098?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="w-100 h-100 object-fit-cover rounded-0" alt="Phantom Speed Studs" loading="lazy">
+            </div>
+            <div class="card-body px-2 d-flex flex-column">
+              <p class="small text-secondary mb-1">Football</p>
+              <h3 class="h6 fw-bold mb-1" style="min-height:2.6rem;">Phantom Speed Studs</h3>
+              <p class="small text-secondary mb-2">Firm ground · Volt</p>
+              <p class="fw-bold mb-0 mt-auto pt-2">₹7,499</p>
+            
+              <button type="button" class="btn btn-dark btn-sm rounded-0 w-100 mt-3 add-to-cart" data-name="Phantom Speed Studs" data-price="7499">ADD TO CART +</button>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 border-0 rounded-0" style="background-color:#F4F2EC;">
+            <div class="position-relative ratio ratio-1x1 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1587992991146-0bf67f942a3e?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="w-100 h-100 object-fit-cover rounded-0" alt="Guardian Flex Shin Pads" loading="lazy">
+            </div>
+            <div class="card-body px-2 d-flex flex-column">
+              <p class="small text-secondary mb-1">Football</p>
+              <h3 class="h6 fw-bold mb-1" style="min-height:2.6rem;">Guardian Flex Shin Pads</h3>
+              <p class="small text-secondary mb-2">Lightweight shell · Pair</p>
+              <p class="fw-bold mb-0 mt-auto pt-2">₹1,299<span class="text-secondary text-decoration-line-through ms-2">₹1,599</span></p>
+            
+              <button type="button" class="btn btn-dark btn-sm rounded-0 w-100 mt-3 add-to-cart" data-name="Guardian Flex Shin Pads" data-price="1299">ADD TO CART +</button>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 border-0 rounded-0" style="background-color:#F4F2EC;">
+            <div class="position-relative ratio ratio-1x1 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1760177379284-b68471fdd217?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="w-100 h-100 object-fit-cover rounded-0" alt="Titan GK Pro Gloves" loading="lazy">
+            </div>
+            <div class="card-body px-2 d-flex flex-column">
+              <p class="small text-secondary mb-1">Football</p>
+              <h3 class="h6 fw-bold mb-1" style="min-height:2.6rem;">Titan GK Pro Gloves</h3>
+              <p class="small text-secondary mb-2">Latex grip · Green</p>
+              <p class="fw-bold mb-0 mt-auto pt-2">₹2,999</p>
+            
+              <button type="button" class="btn btn-dark btn-sm rounded-0 w-100 mt-3 add-to-cart" data-name="Titan GK Pro Gloves" data-price="2999">ADD TO CART +</button>
+            </div>
+          </article>
+        </div>
+        <div class="col" id="basketball">
+          <article class="card h-100 border-0 rounded-0" style="background-color:#F4F2EC;">
+            <div class="position-relative ratio ratio-1x1 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1616968308985-aa7a285415b0?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="w-100 h-100 object-fit-cover rounded-0" alt="Street Pro Basketball" loading="lazy">
+            </div>
+            <div class="card-body px-2 d-flex flex-column">
+              <p class="small text-secondary mb-1">Basketball</p>
+              <h3 class="h6 fw-bold mb-1" style="min-height:2.6rem;">Street Pro Basketball</h3>
+              <p class="small text-secondary mb-2">Indoor / Outdoor · Size 7</p>
+              <p class="fw-bold mb-0 mt-auto pt-2">₹1,899</p>
+            
+              <button type="button" class="btn btn-dark btn-sm rounded-0 w-100 mt-3 add-to-cart" data-name="Street Pro Basketball" data-price="1899">ADD TO CART +</button>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 border-0 rounded-0" style="background-color:#F4F2EC;">
+            <div class="position-relative ratio ratio-1x1 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1583181795674-d0cf0cdf64e4?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="w-100 h-100 object-fit-cover rounded-0" alt="All-Weather Hoop &amp; Rim" loading="lazy">
+            </div>
+            <div class="card-body px-2 d-flex flex-column">
+              <p class="small text-secondary mb-1">Basketball</p>
+              <h3 class="h6 fw-bold mb-1" style="min-height:2.6rem;">All-Weather Hoop &amp; Rim</h3>
+              <p class="small text-secondary mb-2">45 cm steel rim · Net included</p>
+              <p class="fw-bold mb-0 mt-auto pt-2">₹5,999<span class="text-secondary text-decoration-line-through ms-2">₹6,999</span></p>
+            
+              <button type="button" class="btn btn-dark btn-sm rounded-0 w-100 mt-3 add-to-cart" data-name="All-Weather Hoop &amp;amp; Rim" data-price="5999">ADD TO CART +</button>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 border-0 rounded-0" style="background-color:#F4F2EC;">
+            <div class="position-relative ratio ratio-1x1 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1595909336425-5bf541155dec?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="w-100 h-100 object-fit-cover rounded-0" alt="Court Elevate Basketball Shoes" loading="lazy">
+            </div>
+            <div class="card-body px-2 d-flex flex-column">
+              <p class="small text-secondary mb-1">Basketball</p>
+              <h3 class="h6 fw-bold mb-1" style="min-height:2.6rem;">Court Elevate Basketball Shoes</h3>
+              <p class="small text-secondary mb-2">Black / White · High top</p>
+              <p class="fw-bold mb-0 mt-auto pt-2">₹8,499</p>
+            
+              <button type="button" class="btn btn-dark btn-sm rounded-0 w-100 mt-3 add-to-cart" data-name="Court Elevate Basketball Shoes" data-price="8499">ADD TO CART +</button>
+            </div>
+          </article>
+        </div>
+        <div class="col" id="cricket">
+          <article class="card h-100 border-0 rounded-0" style="background-color:#F4F2EC;">
+            <div class="position-relative ratio ratio-1x1 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1587385789097-0197a7fbd179?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="w-100 h-100 object-fit-cover rounded-0" alt="Test Grade Leather Ball" loading="lazy">
+            </div>
+            <div class="card-body px-2 d-flex flex-column">
+              <p class="small text-secondary mb-1">Cricket</p>
+              <h3 class="h6 fw-bold mb-1" style="min-height:2.6rem;">Test Grade Leather Ball</h3>
+              <p class="small text-secondary mb-2">Red leather · 156 g</p>
+              <p class="fw-bold mb-0 mt-auto pt-2">₹1,399</p>
+            
+              <button type="button" class="btn btn-dark btn-sm rounded-0 w-100 mt-3 add-to-cart" data-name="Test Grade Leather Ball" data-price="1399">ADD TO CART +</button>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 border-0 rounded-0" style="background-color:#F4F2EC;">
+            <div class="position-relative ratio ratio-1x1 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1758791184255-411236a49346?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="w-100 h-100 object-fit-cover rounded-0" alt="Pro Willow Cricket Bat" loading="lazy">
+            </div>
+            <div class="card-body px-2 d-flex flex-column">
+              <p class="small text-secondary mb-1">Cricket</p>
+              <h3 class="h6 fw-bold mb-1" style="min-height:2.6rem;">Pro Willow Cricket Bat</h3>
+              <p class="small text-secondary mb-2">English willow · Short handle</p>
+              <p class="fw-bold mb-0 mt-auto pt-2">₹6,999<span class="text-secondary text-decoration-line-through ms-2">₹8,499</span></p>
+            
+              <button type="button" class="btn btn-dark btn-sm rounded-0 w-100 mt-3 add-to-cart" data-name="Pro Willow Cricket Bat" data-price="6999">ADD TO CART +</button>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 border-0 rounded-0" style="background-color:#F4F2EC;">
+            <div class="position-relative ratio ratio-1x1 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1759733841123-b8e1d75ee45c?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="w-100 h-100 object-fit-cover rounded-0" alt="Tournament Wooden Stumps" loading="lazy">
+            </div>
+            <div class="card-body px-2 d-flex flex-column">
+              <p class="small text-secondary mb-1">Cricket</p>
+              <h3 class="h6 fw-bold mb-1" style="min-height:2.6rem;">Tournament Wooden Stumps</h3>
+              <p class="small text-secondary mb-2">Full size · 6 bails</p>
+              <p class="fw-bold mb-0 mt-auto pt-2">₹2,199</p>
+            
+              <button type="button" class="btn btn-dark btn-sm rounded-0 w-100 mt-3 add-to-cart" data-name="Tournament Wooden Stumps" data-price="2199">ADD TO CART +</button>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 border-0 rounded-0" style="background-color:#F4F2EC;">
+            <div class="position-relative ratio ratio-1x1 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1674986778924-7a33c1531443?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="w-100 h-100 object-fit-cover rounded-0" alt="Elite Complete Cricket Kit" loading="lazy">
+            </div>
+            <div class="card-body px-2 d-flex flex-column">
+              <p class="small text-secondary mb-1">Cricket</p>
+              <h3 class="h6 fw-bold mb-1" style="min-height:2.6rem;">Elite Complete Cricket Kit</h3>
+              <p class="small text-secondary mb-2">Bat, pads, gloves, helmet &amp; bag</p>
+              <p class="fw-bold mb-0 mt-auto pt-2">₹14,999<span class="text-secondary text-decoration-line-through ms-2">₹17,999</span></p>
+            
+              <button type="button" class="btn btn-dark btn-sm rounded-0 w-100 mt-3 add-to-cart" data-name="Elite Complete Cricket Kit" data-price="14999">ADD TO CART +</button>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 border-0 rounded-0" style="background-color:#F4F2EC;">
+            <div class="position-relative ratio ratio-1x1 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1619735497594-d286fd8d2d39?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="w-100 h-100 object-fit-cover rounded-0" alt="Street Court High" loading="lazy">
+            </div>
+            <div class="card-body px-2 d-flex flex-column">
+              <p class="small text-secondary mb-1">Basketball</p>
+              <h3 class="h6 fw-bold mb-1" style="min-height:2.6rem;">Street Court High</h3>
+              <p class="small text-secondary mb-2">Black / Sport red</p>
+              <p class="fw-bold mb-0 mt-auto pt-2">₹9,499</p>
+            
+              <button type="button" class="btn btn-dark btn-sm rounded-0 w-100 mt-3 add-to-cart" data-name="Street Court High" data-price="9499">ADD TO CART +</button>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 border-0 rounded-0" style="background-color:#F4F2EC;">
+            <div class="position-relative ratio ratio-1x1 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1593341646782-e0b495cff86d?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="w-100 h-100 object-fit-cover rounded-0" alt="Power Grip Batting Gloves" loading="lazy">
+            </div>
+            <div class="card-body px-2 d-flex flex-column">
+              <p class="small text-secondary mb-1">Cricket</p>
+              <h3 class="h6 fw-bold mb-1" style="min-height:2.6rem;">Power Grip Batting Gloves</h3>
+              <p class="small text-secondary mb-2">High-density protection · Pair</p>
+              <p class="fw-bold mb-0 mt-auto pt-2">₹1,899</p>
+            
+              <button type="button" class="btn btn-dark btn-sm rounded-0 w-100 mt-3 add-to-cart" data-name="Power Grip Batting Gloves" data-price="1899">ADD TO CART +</button>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 border-0 rounded-0" style="background-color:#F4F2EC;">
+            <div class="position-relative ratio ratio-1x1 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1650744784287-66283639f54b?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="w-100 h-100 object-fit-cover rounded-0" alt="Pace 2-in-1 Running Shorts" loading="lazy">
+            </div>
+            <div class="card-body px-2 d-flex flex-column">
+              <p class="small text-secondary mb-1">Running</p>
+              <h3 class="h6 fw-bold mb-1" style="min-height:2.6rem;">Pace 2-in-1 Running Shorts</h3>
+              <p class="small text-secondary mb-2">Quick-dry · Phone pocket</p>
+              <p class="fw-bold mb-0 mt-auto pt-2">₹1,999<span class="text-secondary text-decoration-line-through ms-2">₹2,499</span></p>
+            
+              <button type="button" class="btn btn-dark btn-sm rounded-0 w-100 mt-3 add-to-cart" data-name="Pace 2-in-1 Running Shorts" data-price="1999">ADD TO CART +</button>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 border-0 rounded-0" style="background-color:#F4F2EC;">
+            <div class="position-relative ratio ratio-1x1 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1644055154268-758a78b62d48?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="w-100 h-100 object-fit-cover rounded-0" alt="FlowGrip Running Sipper" loading="lazy">
+            </div>
+            <div class="card-body px-2 d-flex flex-column">
+              <p class="small text-secondary mb-1">Running</p>
+              <h3 class="h6 fw-bold mb-1" style="min-height:2.6rem;">FlowGrip Running Sipper</h3>
+              <p class="small text-secondary mb-2">750 ml · BPA-free</p>
+              <p class="fw-bold mb-0 mt-auto pt-2">₹899</p>
+            
+              <button type="button" class="btn btn-dark btn-sm rounded-0 w-100 mt-3 add-to-cart" data-name="FlowGrip Running Sipper" data-price="899">ADD TO CART +</button>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 border-0 rounded-0" style="background-color:#F4F2EC;">
+            <div class="position-relative ratio ratio-1x1 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1676041669566-fead69bd7007?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="w-100 h-100 object-fit-cover rounded-0" alt="Everyday Performance Socks" loading="lazy">
+            </div>
+            <div class="card-body px-2 d-flex flex-column">
+              <p class="small text-secondary mb-1">Running</p>
+              <h3 class="h6 fw-bold mb-1" style="min-height:2.6rem;">Everyday Performance Socks</h3>
+              <p class="small text-secondary mb-2">Cushioned · Pack of 3</p>
+              <p class="fw-bold mb-0 mt-auto pt-2">₹799<span class="text-secondary text-decoration-line-through ms-2">₹999</span></p>
+            
+              <button type="button" class="btn btn-dark btn-sm rounded-0 w-100 mt-3 add-to-cart" data-name="Everyday Performance Socks" data-price="799">ADD TO CART +</button>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 border-0 rounded-0" style="background-color:#F4F2EC;">
+            <div class="position-relative ratio ratio-1x1 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1701859072683-3f09911513fb?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="w-100 h-100 object-fit-cover rounded-0" alt="Rapid Hydration Electrolytes" loading="lazy">
+            </div>
+            <div class="card-body px-2 d-flex flex-column">
+              <p class="small text-secondary mb-1">Running</p>
+              <h3 class="h6 fw-bold mb-1" style="min-height:2.6rem;">Rapid Hydration Electrolytes</h3>
+              <p class="small text-secondary mb-2">Lemon lime · 10 sachets</p>
+              <p class="fw-bold mb-0 mt-auto pt-2">₹499</p>
+            
+              <button type="button" class="btn btn-dark btn-sm rounded-0 w-100 mt-3 add-to-cart" data-name="Rapid Hydration Electrolytes" data-price="499">ADD TO CART +</button>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 border-0 rounded-0" style="background-color:#F4F2EC;">
+            <div class="position-relative ratio ratio-1x1 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1696688713460-de12ac76ebc6?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="w-100 h-100 object-fit-cover rounded-0" alt="Stride GPS Running Watch" loading="lazy">
+            </div>
+            <div class="card-body px-2 d-flex flex-column">
+              <p class="small text-secondary mb-1">Running</p>
+              <h3 class="h6 fw-bold mb-1" style="min-height:2.6rem;">Stride GPS Running Watch</h3>
+              <p class="small text-secondary mb-2">GPS · Heart rate · 7-day battery</p>
+              <p class="fw-bold mb-0 mt-auto pt-2">₹12,999<span class="text-secondary text-decoration-line-through ms-2">₹14,999</span></p>
+            
+              <button type="button" class="btn btn-dark btn-sm rounded-0 w-100 mt-3 add-to-cart" data-name="Stride GPS Running Watch" data-price="12999">ADD TO CART +</button>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 border-0 rounded-0" style="background-color:#F4F2EC;">
+            <div class="position-relative ratio ratio-1x1 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1770887752071-f03101c81bca?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="w-100 h-100 object-fit-cover rounded-0" alt="AeroLight Running Cap" loading="lazy">
+            </div>
+            <div class="card-body px-2 d-flex flex-column">
+              <p class="small text-secondary mb-1">Running</p>
+              <h3 class="h6 fw-bold mb-1" style="min-height:2.6rem;">AeroLight Running Cap</h3>
+              <p class="small text-secondary mb-2">Breathable · Reflective trim</p>
+              <p class="fw-bold mb-0 mt-auto pt-2">₹999</p>
+            
+              <button type="button" class="btn btn-dark btn-sm rounded-0 w-100 mt-3 add-to-cart" data-name="AeroLight Running Cap" data-price="999">ADD TO CART +</button>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 border-0 rounded-0" style="background-color:#F4F2EC;">
+            <div class="position-relative ratio ratio-1x1 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1543255773-ad33ae7efd7e?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="w-100 h-100 object-fit-cover rounded-0" alt="TrailFlow Running Backpack" loading="lazy">
+            </div>
+            <div class="card-body px-2 d-flex flex-column">
+              <p class="small text-secondary mb-1">Running</p>
+              <h3 class="h6 fw-bold mb-1" style="min-height:2.6rem;">TrailFlow Running Backpack</h3>
+              <p class="small text-secondary mb-2">8 L · Hydration compatible</p>
+              <p class="fw-bold mb-0 mt-auto pt-2">₹3,499<span class="text-secondary text-decoration-line-through ms-2">₹3,999</span></p>
+            
+              <button type="button" class="btn btn-dark btn-sm rounded-0 w-100 mt-3 add-to-cart" data-name="TrailFlow Running Backpack" data-price="3499">ADD TO CART +</button>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 border-0 rounded-0" style="background-color:#F4F2EC;">
+            <div class="position-relative ratio ratio-1x1 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1770917278970-c9936178a8dd?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="w-100 h-100 object-fit-cover rounded-0" alt="NightBeam 500 Headlamp" loading="lazy">
+            </div>
+            <div class="card-body px-2 d-flex flex-column">
+              <p class="small text-secondary mb-1">Running</p>
+              <h3 class="h6 fw-bold mb-1" style="min-height:2.6rem;">NightBeam 500 Headlamp</h3>
+              <p class="small text-secondary mb-2">500 lumens · Rechargeable</p>
+              <p class="fw-bold mb-0 mt-auto pt-2">₹2,299</p>
+            
+              <button type="button" class="btn btn-dark btn-sm rounded-0 w-100 mt-3 add-to-cart" data-name="NightBeam 500 Headlamp" data-price="2299">ADD TO CART +</button>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 border-0 rounded-0" style="background-color:#F4F2EC;">
+            <div class="position-relative ratio ratio-1x1 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1625834317364-b32c140fd360?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="w-100 h-100 object-fit-cover rounded-0" alt="CoreLock Training Sipper" loading="lazy">
+            </div>
+            <div class="card-body px-2 d-flex flex-column">
+              <p class="small text-secondary mb-1">Training</p>
+              <h3 class="h6 fw-bold mb-1" style="min-height:2.6rem;">CoreLock Training Sipper</h3>
+              <p class="small text-secondary mb-2">900 ml · Leakproof shaker</p>
+              <p class="fw-bold mb-0 mt-auto pt-2">₹799</p>
+            
+              <button type="button" class="btn btn-dark btn-sm rounded-0 w-100 mt-3 add-to-cart" data-name="CoreLock Training Sipper" data-price="799">ADD TO CART +</button>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 border-0 rounded-0" style="background-color:#F4F2EC;">
+            <div class="position-relative ratio ratio-1x1 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1588733162458-28da22719e51?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="w-100 h-100 object-fit-cover rounded-0" alt="HexPro Dumbbell Pair" loading="lazy">
+            </div>
+            <div class="card-body px-2 d-flex flex-column">
+              <p class="small text-secondary mb-1">Training</p>
+              <h3 class="h6 fw-bold mb-1" style="min-height:2.6rem;">HexPro Dumbbell Pair</h3>
+              <p class="small text-secondary mb-2">5 kg each · Rubber coated</p>
+              <p class="fw-bold mb-0 mt-auto pt-2">₹2,999<span class="text-secondary text-decoration-line-through ms-2">₹3,499</span></p>
+            
+              <button type="button" class="btn btn-dark btn-sm rounded-0 w-100 mt-3 add-to-cart" data-name="HexPro Dumbbell Pair" data-price="2999">ADD TO CART +</button>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 border-0 rounded-0" style="background-color:#F4F2EC;">
+            <div class="position-relative ratio ratio-1x1 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1692506530242-c12d6c3ae2e2?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="w-100 h-100 object-fit-cover rounded-0" alt="Vault 35L Gym Bag" loading="lazy">
+            </div>
+            <div class="card-body px-2 d-flex flex-column">
+              <p class="small text-secondary mb-1">Training</p>
+              <h3 class="h6 fw-bold mb-1" style="min-height:2.6rem;">Vault 35L Gym Bag</h3>
+              <p class="small text-secondary mb-2">Shoe compartment · Water resistant</p>
+              <p class="fw-bold mb-0 mt-auto pt-2">₹2,499</p>
+            
+              <button type="button" class="btn btn-dark btn-sm rounded-0 w-100 mt-3 add-to-cart" data-name="Vault 35L Gym Bag" data-price="2499">ADD TO CART +</button>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 border-0 rounded-0" style="background-color:#F4F2EC;">
+            <div class="position-relative ratio ratio-1x1 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="w-100 h-100 object-fit-cover rounded-0" alt="Metaflex Gym Shoes" loading="lazy">
+            </div>
+            <div class="card-body px-2 d-flex flex-column">
+              <p class="small text-secondary mb-1">Training</p>
+              <h3 class="h6 fw-bold mb-1" style="min-height:2.6rem;">Metaflex Gym Shoes</h3>
+              <p class="small text-secondary mb-2">Stable base · Flex forefoot</p>
+              <p class="fw-bold mb-0 mt-auto pt-2">₹5,999<span class="text-secondary text-decoration-line-through ms-2">₹6,999</span></p>
+            
+              <button type="button" class="btn btn-dark btn-sm rounded-0 w-100 mt-3 add-to-cart" data-name="Metaflex Gym Shoes" data-price="5999">ADD TO CART +</button>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 border-0 rounded-0" style="background-color:#F4F2EC;">
+            <div class="position-relative ratio ratio-1x1 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1746796751590-a8c0f15d4900?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="w-100 h-100 object-fit-cover rounded-0" alt="FreshRep Gym Towel" loading="lazy">
+            </div>
+            <div class="card-body px-2 d-flex flex-column">
+              <p class="small text-secondary mb-1">Training</p>
+              <h3 class="h6 fw-bold mb-1" style="min-height:2.6rem;">FreshRep Gym Towel</h3>
+              <p class="small text-secondary mb-2">Microfibre · Quick dry</p>
+              <p class="fw-bold mb-0 mt-auto pt-2">₹599</p>
+            
+              <button type="button" class="btn btn-dark btn-sm rounded-0 w-100 mt-3 add-to-cart" data-name="FreshRep Gym Towel" data-price="599">ADD TO CART +</button>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 border-0 rounded-0" style="background-color:#F4F2EC;">
+            <div class="position-relative ratio ratio-1x1 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1763004871583-4183d64096b1?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="w-100 h-100 object-fit-cover rounded-0" alt="GripBase Training Mat" loading="lazy">
+            </div>
+            <div class="card-body px-2 d-flex flex-column">
+              <p class="small text-secondary mb-1">Training</p>
+              <h3 class="h6 fw-bold mb-1" style="min-height:2.6rem;">GripBase Training Mat</h3>
+              <p class="small text-secondary mb-2">8 mm · Non-slip</p>
+              <p class="fw-bold mb-0 mt-auto pt-2">₹1,799<span class="text-secondary text-decoration-line-through ms-2">₹2,199</span></p>
+            
+              <button type="button" class="btn btn-dark btn-sm rounded-0 w-100 mt-3 add-to-cart" data-name="GripBase Training Mat" data-price="1799">ADD TO CART +</button>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 border-0 rounded-0" style="background-color:#F4F2EC;">
+            <div class="position-relative ratio ratio-1x1 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1659392890880-06c48d2d8839?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="w-100 h-100 object-fit-cover rounded-0" alt="DryMotion Gym T-Shirt" loading="lazy">
+            </div>
+            <div class="card-body px-2 d-flex flex-column">
+              <p class="small text-secondary mb-1">Training</p>
+              <h3 class="h6 fw-bold mb-1" style="min-height:2.6rem;">DryMotion Gym T-Shirt</h3>
+              <p class="small text-secondary mb-2">Sweat-wicking · Regular fit</p>
+              <p class="fw-bold mb-0 mt-auto pt-2">₹1,299</p>
+            
+              <button type="button" class="btn btn-dark btn-sm rounded-0 w-100 mt-3 add-to-cart" data-name="DryMotion Gym T-Shirt" data-price="1299">ADD TO CART +</button>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 border-0 rounded-0" style="background-color:#F4F2EC;">
+            <div class="position-relative ratio ratio-1x1 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1614367674345-f414b2be3e5b?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="w-100 h-100 object-fit-cover rounded-0" alt="FlexForm Gym Lowers" loading="lazy">
+            </div>
+            <div class="card-body px-2 d-flex flex-column">
+              <p class="small text-secondary mb-1">Training</p>
+              <h3 class="h6 fw-bold mb-1" style="min-height:2.6rem;">FlexForm Gym Lowers</h3>
+              <p class="small text-secondary mb-2">Tapered fit · Stretch fabric</p>
+              <p class="fw-bold mb-0 mt-auto pt-2">₹1,999<span class="text-secondary text-decoration-line-through ms-2">₹2,499</span></p>
+            
+              <button type="button" class="btn btn-dark btn-sm rounded-0 w-100 mt-3 add-to-cart" data-name="FlexForm Gym Lowers" data-price="1999">ADD TO CART +</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Campaign -->
+    <section class="container-fluid bg-dark text-white py-5" id="collections">
+      <div class="container py-lg-4">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-5">
+            <p class="fw-bold text-uppercase small" style="color:#D9FF43;">SPORTIFY FIELD NOTES · 01</p>
+            <h2 class="display-4 fw-bold">Every pitch is your arena.</h2>
+            <p class="lead">From the first whistle to stoppage time, play with total control. Match balls, speed studs and protection built for the full ninety.</p>
+            <a href="#shop" class="btn btn-lg rounded-0 fw-bold" style="background-color:#D9FF43;border-color:#D9FF43;color:#141414;">SHOP FOOTBALL →</a>
+            <p class="mt-4 small text-secondary">FOOTBALL　 CRICKET　 BASKETBALL　 RUNNING　 TRAINING</p>
+          </div>
+          <div class="col-lg-7">
+            <img src="https://images.unsplash.com/photo-1691755386166-dd14b8633098?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&q=90&w=1400" class="img-fluid w-100" alt="Football players competing on a green pitch">
+            <p class="fw-bold mt-2 mb-0" style="color:#D9FF43;">90:00 <span class="text-white fw-normal">PLAY TO WIN</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Delivery cities -->
+    <section class="container py-5 my-lg-4" id="delivery">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6">
+          <p class="fw-bold text-uppercase small" style="color:#2535E8;">SPORTIFY DELIVERS</p>
+          <h2 class="display-5 fw-bold">From our court to your city.</h2>
+          <p class="lead">Fast, tracked delivery to metros, tier-2 cities and thousands of towns across India. Enter your PIN code at checkout for an exact delivery date.</p>
+        </div>
+        <div class="col-lg-6">
+          <div class="row row-cols-2 g-3">
+            <div class="col"><div class="border-bottom pb-2"><span class="fw-bold me-3" style="color:#2535E8;">01</span>Delhi NCR</div></div>
+            <div class="col"><div class="border-bottom pb-2"><span class="fw-bold me-3" style="color:#2535E8;">02</span>Mumbai</div></div>
+            <div class="col"><div class="border-bottom pb-2"><span class="fw-bold me-3" style="color:#2535E8;">03</span>Bengaluru</div></div>
+            <div class="col"><div class="border-bottom pb-2"><span class="fw-bold me-3" style="color:#2535E8;">04</span>Chennai</div></div>
+            <div class="col"><div class="border-bottom pb-2"><span class="fw-bold me-3" style="color:#2535E8;">05</span>Kolkata</div></div>
+            <div class="col"><div class="border-bottom pb-2"><span class="fw-bold me-3" style="color:#2535E8;">06</span>Hyderabad</div></div>
+            <div class="col"><div class="border-bottom pb-2"><span class="fw-bold me-3" style="color:#2535E8;">07</span>Pune</div></div>
+            <div class="col"><div class="border-bottom pb-2"><span class="fw-bold me-3" style="color:#2535E8;">08</span>Ahmedabad</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="container-fluid py-4" style="background-color:#D9FF43;color:#141414;">
+      <div class="container">
+        <div class="row row-cols-1 row-cols-md-3 g-4 text-center text-md-start">
+          <div class="col"><p class="fw-bold mb-1">01 · FREE SHIPPING</p><p class="mb-0">Across India on orders over ₹999.</p></div>
+          <div class="col"><p class="fw-bold mb-1">02 · 30-DAY RETURNS</p><p class="mb-0">Try it. Test it. Send it back.</p></div>
+          <div class="col"><p class="fw-bold mb-1">03 · UPI & COD</p><p class="mb-0">Pay securely your way at checkout.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <!-- Signup modal: front-end demo only; no account is sent to a server -->
+  <div class="modal fade" id="signupModal" tabindex="-1" aria-labelledby="signupModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-0">
+        <div class="modal-header bg-dark text-white rounded-0">
+          <div><p class="small fw-bold mb-1" style="color:#D9FF43;">JOIN THE SPORTIFY COMMUNITY</p><h2 class="modal-title h4 fw-bold" id="signupModalLabel">Create your account</h2></div>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <form id="signupForm">
+          <div class="modal-body p-4">
+            <div class="mb-3"><label for="signupName" class="form-label fw-semibold">Full name</label><input id="signupName" class="form-control rounded-0" type="text" placeholder="Your name" required></div>
+            <div class="mb-3"><label for="signupEmail" class="form-label fw-semibold">Email address</label><input id="signupEmail" class="form-control rounded-0" type="email" placeholder="you@example.com" required></div>
+            <div class="mb-3"><label for="signupPassword" class="form-label fw-semibold">Password</label><input id="signupPassword" class="form-control rounded-0" type="password" minlength="6" placeholder="At least 6 characters" required></div>
+            <div class="form-check"><input id="signupTerms" class="form-check-input" type="checkbox" required><label class="form-check-label small" for="signupTerms">I agree to the Sportify demo terms.</label></div>
+            <div id="signupMessage" class="alert alert-success rounded-0 mt-3 mb-0 d-none" role="status"></div>
+            <p class="small text-secondary mt-3 mb-0">Demo signup: your details are checked in this browser only. No real account is created and no data is sent to a server.</p>
+          </div>
+          <div class="modal-footer"><button type="button" class="btn btn-outline-dark rounded-0" data-bs-dismiss="modal">CANCEL</button><button type="submit" class="btn btn-dark rounded-0">CREATE ACCOUNT →</button></div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shopping cart modal -->
+  <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content rounded-0">
+        <div class="modal-header bg-dark text-white rounded-0">
+          <div><p class="small fw-bold mb-1" style="color:#D9FF43;">YOUR SPORTIFY BAG</p><h2 class="modal-title h4 fw-bold" id="cartModalLabel">Shopping cart</h2></div>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <div id="cartItems"><p class="text-secondary mb-0">Your cart is empty. Add some gear to get started!</p></div>
+          <div class="border-top mt-3 pt-3 d-flex justify-content-between align-items-center"><span class="fw-bold">Subtotal</span><span class="h5 fw-bold mb-0" id="cartSubtotal">₹0</span></div>
+          <p class="small text-secondary mt-2 mb-0" id="shippingMessage">Free shipping on orders over ₹999.</p>
+        </div>
+        <div class="modal-footer"><button type="button" class="btn btn-outline-dark rounded-0" data-bs-dismiss="modal">CONTINUE SHOPPING</button><button type="button" class="btn btn-dark rounded-0" id="checkoutButton">PROCEED TO CHECKOUT →</button></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white py-5" id="footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <h2 class="fw-bold">SPORTI<span style="color:#D9FF43;">FY.</span></h2>
+          <p class="text-white-50">For the work. For the win.<br>For whatever moves you.</p>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h3 class="h6 fw-bold" style="color:#D9FF43;">SHOP</h3>
+          <a class="d-block link-light mb-2" href="#shop">Football</a>
+          <a class="d-block link-light mb-2" href="#shop">Cricket</a>
+          <a class="d-block link-light mb-2" href="#shop">Basketball</a>
+          <a class="d-block link-light mb-2" href="#shop">New arrivals</a>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h3 class="h6 fw-bold" style="color:#D9FF43;">HELP</h3>
+          <a class="d-block link-light mb-2" href="mailto:help@sportify.in">Contact us</a>
+          <a class="d-block link-light mb-2" href="#delivery">Track order</a>
+          <a class="d-block link-light mb-2" href="#footer">Size guide</a>
+          <a class="d-block link-light mb-2" href="#footer">Returns</a>
+        </div>
+        <div class="col-lg-4">
+          <h3 class="h6 fw-bold" style="color:#D9FF43;">GET IN THE GAME</h3>
+          <p class="text-white-50">New drops, stories and member-only access.</p>
+          <form id="newsletterForm">
+            <label for="email" class="form-label">Email address</label>
+            <div class="input-group">
+              <input id="email" type="email" class="form-control rounded-0" placeholder="you@example.com">
+              <button class="btn rounded-0" style="background-color:#D9FF43;border-color:#D9FF43;color:#141414;" type="submit">JOIN →</button>
+            </div>
+          </form>
+          <p id="newsletterMessage" class="small mt-2 mb-0" aria-live="polite"></p>
+        </div>
+      </div>
+      <hr class="border-secondary my-4">
+      <div class="d-flex flex-wrap justify-content-between gap-2 small text-white-50">
+        <span>© 2025 Sportify</span>
+        <span>Designed in India. Built for every player.</span>
+        <span>Privacy　 Terms　 Accessibility</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Sportify demo cart: saved in this browser using localStorage.
+    const cart = JSON.parse(localStorage.getItem('sportifyCart') || '[]');
+    const cartCount = document.getElementById('cartCount');
+    const cartItems = document.getElementById('cartItems');
+    const cartSubtotal = document.getElementById('cartSubtotal');
+    const shippingMessage = document.getElementById('shippingMessage');
+
+    function saveCart() {
+      localStorage.setItem('sportifyCart', JSON.stringify(cart));
+      renderCart();
+    }
+
+    function renderCart() {
+      const totalQuantity = cart.reduce((sum, item) => sum + item.quantity, 0);
+      const subtotal = cart.reduce((sum, item) => sum + item.price * item.quantity, 0);
+      cartCount.textContent = totalQuantity;
+      cartSubtotal.textContent = '₹' + subtotal.toLocaleString('en-IN');
+
+      if (cart.length === 0) {
+        cartItems.innerHTML = '<p class="text-secondary mb-0">Your cart is empty. Add some gear to get started!</p>';
+      } else {
+        cartItems.innerHTML = cart.map((item, index) => `
+          <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 border-bottom py-3">
+            <div class="flex-grow-1"><div class="fw-bold">${escapeHTML(item.name)}</div><div class="small text-secondary">₹${item.price.toLocaleString('en-IN')} each</div></div>
+            <div class="d-flex align-items-center gap-2">
+              <button class="btn btn-outline-dark btn-sm rounded-0" type="button" data-cart-action="minus" data-index="${index}" aria-label="Decrease quantity">−</button>
+              <span class="fw-bold">${item.quantity}</span>
+              <button class="btn btn-outline-dark btn-sm rounded-0" type="button" data-cart-action="plus" data-index="${index}" aria-label="Increase quantity">+</button>
+              <button class="btn btn-link link-danger btn-sm" type="button" data-cart-action="remove" data-index="${index}">Remove</button>
+            </div>
+            <div class="fw-bold">₹${(item.price * item.quantity).toLocaleString('en-IN')}</div>
+          </div>`).join('');
+      }
+      shippingMessage.textContent = subtotal >= 999 ? 'Great! Your order qualifies for free shipping.' : 'Add ₹' + (999 - subtotal).toLocaleString('en-IN') + ' more for free shipping.';
+    }
+
+    function escapeHTML(value) {
+      return value.replace(/[&<>"']/g, character => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[character]));
+    }
+
+    document.querySelectorAll('.add-to-cart').forEach(button => {
+      button.addEventListener('click', () => {
+        const name = button.dataset.name;
+        const price = Number(button.dataset.price);
+        const existing = cart.find(item => item.name === name);
+        if (existing) existing.quantity += 1;
+        else cart.push({name, price, quantity: 1});
+        saveCart();
+        const originalText = button.textContent;
+        button.textContent = 'ADDED ✓';
+        button.classList.replace('btn-dark', 'btn-success');
+        setTimeout(() => { button.textContent = originalText; button.classList.replace('btn-success', 'btn-dark'); }, 900);
+      });
+    });
+
+    cartItems.addEventListener('click', event => {
+      const button = event.target.closest('button[data-cart-action]');
+      if (!button) return;
+      const index = Number(button.dataset.index);
+      const action = button.dataset.cartAction;
+      if (action === 'plus') cart[index].quantity += 1;
+      if (action === 'minus') cart[index].quantity -= 1;
+      if (action === 'remove' || cart[index].quantity <= 0) cart.splice(index, 1);
+      saveCart();
+    });
+
+    document.getElementById('signupForm').addEventListener('submit', event => {
+      event.preventDefault();
+      const name = document.getElementById('signupName').value.trim();
+      const message = document.getElementById('signupMessage');
+      message.textContent = 'Welcome to Sportify, ' + name + '! Your demo signup is complete.';
+      message.classList.remove('d-none');
+      event.target.reset();
+    });
+
+    document.getElementById('checkoutButton').addEventListener('click', () => {
+      if (cart.length === 0) {
+        alert('Your cart is empty. Add a product before checkout.');
+        return;
+      }
+      alert('This is a front-end demo. Your cart total is ' + cartSubtotal.textContent + '. A real payment/checkout system needs a secure backend.');
+    });
+
+    document.getElementById('newsletterForm').addEventListener('submit', event => {
+      event.preventDefault();
+      document.getElementById('newsletterMessage').textContent = 'Thanks for joining the Sportify updates! (Demo only)';
+      event.target.reset();
+    });
+
+    renderCart();
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,536 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sportify sports shopping website">
+  <title>Sportify | Sports Store</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+  <!-- Announcement bar -->
+  <div class="bg-dark text-white text-center py-2">
+    <p class="mb-0">FREE DELIVERY ACROSS INDIA ON ORDERS OVER ₹999</p>
+  </div>
+
+  <!-- Navigation bar -->
+  <nav class="navbar bg-light border-bottom">
+    <div class="container-fluid flex-wrap justify-content-between">
+      <a class="navbar-brand fw-bold fs-3" href="#home">SPORTIFY.</a>
+      <div class="d-flex flex-wrap gap-3">
+        <a class="nav-link" href="#football">Football</a>
+        <a class="nav-link" href="#cricket">Cricket</a>
+        <a class="nav-link" href="#basketball">Basketball</a>
+        <a class="nav-link" href="#running">Running</a>
+        <a class="nav-link" href="#training">Training</a>
+      </div>
+      <span class="fw-semibold">PLAY BOLD. MOVE FREE.</span>
+    </div>
+  </nav>
+
+  <main id="home">
+    <!-- Hero section -->
+    <section class="container-fluid bg-dark text-white py-5">
+      <div class="container py-4">
+        <div class="row align-items-center g-4">
+          <div class="col-12 col-lg-6">
+            <p class="text-uppercase fw-bold">MOVE WITHOUT LIMITS</p>
+            <h1 class="display-3 fw-bold">BUILT FOR YOUR NEXT MOVE.</h1>
+            <p class="lead">Find performance gear for the pitch, court, crease and every move in between.</p>
+            <a href="#products" class="btn btn-light btn-lg">SHOP ALL SPORTS</a>
+          </div>
+          <div class="col-12 col-lg-6">
+            <img src="https://images.unsplash.com/photo-1509833903111-9cb142f644e4?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=90&amp;w=1800" class="img-fluid rounded" alt="Athlete running outdoors">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand message -->
+    <section class="bg-light py-3">
+      <div class="container d-flex flex-wrap justify-content-around gap-3 text-center fw-bold">
+        <span>PLAY BOLD</span><span>✦</span><span>MOVE FREE</span><span>✦</span><span>GO FURTHER</span><span>✦</span><span>KHELO DIL SE</span>
+      </div>
+    </section>
+
+    <!-- Sports categories -->
+    <section class="container py-5" id="sports">
+      <div class="text-center mb-4">
+        <p class="text-uppercase fw-bold">CHOOSE YOUR GAME</p>
+        <h2 class="display-6 fw-bold">Made for how India plays.</h2>
+        <p class="lead">Find the right gear for the sport you love.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-6 col-md-4 col-lg">
+          <a href="#football" class="card h-100 text-decoration-none text-dark">
+            <img src="https://images.unsplash.com/photo-1691755386166-dd14b8633098?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=1200" class="card-img-top img-fluid" alt="Football equipment and action">
+            <div class="card-body">
+              <h3 class="card-title h5 fw-bold">Football</h3>
+              <p class="card-text">Explore Football gear</p>
+            </div>
+          </a>
+        </div>
+        <div class="col-6 col-md-4 col-lg">
+          <a href="#cricket" class="card h-100 text-decoration-none text-dark">
+            <img src="https://images.unsplash.com/photo-1593341646782-e0b495cff86d?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=1200" class="card-img-top img-fluid" alt="Cricket equipment and action">
+            <div class="card-body">
+              <h3 class="card-title h5 fw-bold">Cricket</h3>
+              <p class="card-text">Explore Cricket gear</p>
+            </div>
+          </a>
+        </div>
+        <div class="col-6 col-md-4 col-lg">
+          <a href="#basketball" class="card h-100 text-decoration-none text-dark">
+            <img src="https://images.unsplash.com/photo-1790351397926-8e9f1a2fb327?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=1200" class="card-img-top img-fluid" alt="Basketball equipment and action">
+            <div class="card-body">
+              <h3 class="card-title h5 fw-bold">Basketball</h3>
+              <p class="card-text">Explore Basketball gear</p>
+            </div>
+          </a>
+        </div>
+        <div class="col-6 col-md-4 col-lg">
+          <a href="#running" class="card h-100 text-decoration-none text-dark">
+            <img src="https://images.unsplash.com/photo-1522040942177-269680274214?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=1200" class="card-img-top img-fluid" alt="Running equipment and action">
+            <div class="card-body">
+              <h3 class="card-title h5 fw-bold">Running</h3>
+              <p class="card-text">Explore Running gear</p>
+            </div>
+          </a>
+        </div>
+        <div class="col-6 col-md-4 col-lg">
+          <a href="#training" class="card h-100 text-decoration-none text-dark">
+            <img src="https://images.unsplash.com/photo-1683758507025-6e74ad3ca1e5?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=1200" class="card-img-top img-fluid" alt="Training equipment and action">
+            <div class="card-body">
+              <h3 class="card-title h5 fw-bold">Training</h3>
+              <p class="card-text">Explore Training gear</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product catalogue -->
+    <section class="container py-5" id="products">
+      <div class="d-flex flex-wrap justify-content-between align-items-end mb-4">
+        <div>
+          <p class="text-uppercase fw-bold">FRESH FROM SPORTIFY</p>
+          <h2 class="display-6 fw-bold">Gear up. Stand out.</h2>
+          <p class="lead">Performance essentials for every kind of player.</p>
+        </div>
+        <span class="badge text-bg-dark fs-6">31 PRODUCTS</span>
+      </div>
+      <div class="d-flex flex-wrap gap-2 mb-4">
+        <a href="#products" class="btn btn-dark">All gear</a>
+        <a href="#football" class="btn btn-outline-dark">Football</a>
+        <a href="#cricket" class="btn btn-outline-dark">Cricket</a>
+        <a href="#basketball" class="btn btn-outline-dark">Basketball</a>
+        <a href="#running" class="btn btn-outline-dark">Running</a>
+        <a href="#training" class="btn btn-outline-dark">Training</a>
+      </div>
+      <div class="row g-4">
+        <div class="col-6 col-md-4 col-xl-3" id="running">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1605523741177-cd660595c2cf?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="card-img-top img-fluid" alt="Velocity Run Pro" loading="lazy">
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-success mb-2">Bestseller</span>
+              <p class="text-secondary small mb-1">Running</p>
+              <h3 class="card-title h5">Velocity Run Pro</h3>
+              <p class="card-text">Electric lime / Black</p>
+              <div class="mt-auto"><span class="fw-bold">₹8,999</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-xl-3" id="training">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1605523741177-cd660595c2cf?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="card-img-top img-fluid" alt="AeroFlex Trainer" loading="lazy">
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-success mb-2">New</span>
+              <p class="text-secondary small mb-1">Training</p>
+              <h3 class="card-title h5">AeroFlex Trainer</h3>
+              <p class="card-text">Midnight / Ice</p>
+              <div class="mt-auto"><span class="fw-bold">₹6,499</span><span class="text-secondary text-decoration-line-through ms-2">₹7,999</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-xl-3" id="football">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1590179400482-1fd88a562fc0?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="card-img-top img-fluid" alt="Strike Pro Match Football" loading="lazy">
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-success mb-2">Match ready</span>
+              <p class="text-secondary small mb-1">Football</p>
+              <h3 class="card-title h5">Strike Pro Match Football</h3>
+              <p class="card-text">FIFA quality · Size 5</p>
+              <div class="mt-auto"><span class="fw-bold">₹2,499</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-xl-3">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1691755386166-dd14b8633098?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="card-img-top img-fluid" alt="Phantom Speed Studs" loading="lazy">
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-success mb-2">Player pick</span>
+              <p class="text-secondary small mb-1">Football</p>
+              <h3 class="card-title h5">Phantom Speed Studs</h3>
+              <p class="card-text">Firm ground · Volt</p>
+              <div class="mt-auto"><span class="fw-bold">₹7,499</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-xl-3">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1587992991146-0bf67f942a3e?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="card-img-top img-fluid" alt="Guardian Flex Shin Pads" loading="lazy">
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-success mb-2">Great value</span>
+              <p class="text-secondary small mb-1">Football</p>
+              <h3 class="card-title h5">Guardian Flex Shin Pads</h3>
+              <p class="card-text">Lightweight shell · Pair</p>
+              <div class="mt-auto"><span class="fw-bold">₹1,299</span><span class="text-secondary text-decoration-line-through ms-2">₹1,599</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-xl-3">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1760177379284-b68471fdd217?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="card-img-top img-fluid" alt="Titan GK Pro Gloves" loading="lazy">
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-success mb-2">Goalkeeper</span>
+              <p class="text-secondary small mb-1">Football</p>
+              <h3 class="card-title h5">Titan GK Pro Gloves</h3>
+              <p class="card-text">Latex grip · Green</p>
+              <div class="mt-auto"><span class="fw-bold">₹2,999</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-xl-3" id="basketball">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1616968308985-aa7a285415b0?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="card-img-top img-fluid" alt="Street Pro Basketball" loading="lazy">
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-success mb-2">Bestseller</span>
+              <p class="text-secondary small mb-1">Basketball</p>
+              <h3 class="card-title h5">Street Pro Basketball</h3>
+              <p class="card-text">Indoor / Outdoor · Size 7</p>
+              <div class="mt-auto"><span class="fw-bold">₹1,899</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-xl-3">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1583181795674-d0cf0cdf64e4?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="card-img-top img-fluid" alt="All-Weather Hoop &amp; Rim" loading="lazy">
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-success mb-2">Home court</span>
+              <p class="text-secondary small mb-1">Basketball</p>
+              <h3 class="card-title h5">All-Weather Hoop &amp; Rim</h3>
+              <p class="card-text">45 cm steel rim · Net included</p>
+              <div class="mt-auto"><span class="fw-bold">₹5,999</span><span class="text-secondary text-decoration-line-through ms-2">₹6,999</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-xl-3">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1595909336425-5bf541155dec?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="card-img-top img-fluid" alt="Court Elevate Basketball Shoes" loading="lazy">
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-success mb-2">New</span>
+              <p class="text-secondary small mb-1">Basketball</p>
+              <h3 class="card-title h5">Court Elevate Basketball Shoes</h3>
+              <p class="card-text">Black / White · High top</p>
+              <div class="mt-auto"><span class="fw-bold">₹8,499</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-xl-3" id="cricket">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1587385789097-0197a7fbd179?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="card-img-top img-fluid" alt="Test Grade Leather Ball" loading="lazy">
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-success mb-2">Match grade</span>
+              <p class="text-secondary small mb-1">Cricket</p>
+              <h3 class="card-title h5">Test Grade Leather Ball</h3>
+              <p class="card-text">Red leather · 156 g</p>
+              <div class="mt-auto"><span class="fw-bold">₹1,399</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-xl-3">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1758791184255-411236a49346?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="card-img-top img-fluid" alt="Pro Willow Cricket Bat" loading="lazy">
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-success mb-2">Top rated</span>
+              <p class="text-secondary small mb-1">Cricket</p>
+              <h3 class="card-title h5">Pro Willow Cricket Bat</h3>
+              <p class="card-text">English willow · Short handle</p>
+              <div class="mt-auto"><span class="fw-bold">₹6,999</span><span class="text-secondary text-decoration-line-through ms-2">₹8,499</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-xl-3">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1759733841123-b8e1d75ee45c?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="card-img-top img-fluid" alt="Tournament Wooden Stumps" loading="lazy">
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-success mb-2">Club essential</span>
+              <p class="text-secondary small mb-1">Cricket</p>
+              <h3 class="card-title h5">Tournament Wooden Stumps</h3>
+              <p class="card-text">Full size · 6 bails</p>
+              <div class="mt-auto"><span class="fw-bold">₹2,199</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-xl-3">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1674986778924-7a33c1531443?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="card-img-top img-fluid" alt="Elite Complete Cricket Kit" loading="lazy">
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-success mb-2">Complete kit</span>
+              <p class="text-secondary small mb-1">Cricket</p>
+              <h3 class="card-title h5">Elite Complete Cricket Kit</h3>
+              <p class="card-text">Bat, pads, gloves, helmet &amp; bag</p>
+              <div class="mt-auto"><span class="fw-bold">₹14,999</span><span class="text-secondary text-decoration-line-through ms-2">₹17,999</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-xl-3">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1619735497594-d286fd8d2d39?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="card-img-top img-fluid" alt="Street Court High" loading="lazy">
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-success mb-2">Limited</span>
+              <p class="text-secondary small mb-1">Basketball</p>
+              <h3 class="card-title h5">Street Court High</h3>
+              <p class="card-text">Black / Sport red</p>
+              <div class="mt-auto"><span class="fw-bold">₹9,499</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-xl-3">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1593341646782-e0b495cff86d?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="card-img-top img-fluid" alt="Power Grip Batting Gloves" loading="lazy">
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-success mb-2">Academy pick</span>
+              <p class="text-secondary small mb-1">Cricket</p>
+              <h3 class="card-title h5">Power Grip Batting Gloves</h3>
+              <p class="card-text">High-density protection · Pair</p>
+              <div class="mt-auto"><span class="fw-bold">₹1,899</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-xl-3">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1650744784287-66283639f54b?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="card-img-top img-fluid" alt="Pace 2-in-1 Running Shorts" loading="lazy">
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-success mb-2">Runner essential</span>
+              <p class="text-secondary small mb-1">Running</p>
+              <h3 class="card-title h5">Pace 2-in-1 Running Shorts</h3>
+              <p class="card-text">Quick-dry · Phone pocket</p>
+              <div class="mt-auto"><span class="fw-bold">₹1,999</span><span class="text-secondary text-decoration-line-through ms-2">₹2,499</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-xl-3">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1644055154268-758a78b62d48?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="card-img-top img-fluid" alt="FlowGrip Running Sipper" loading="lazy">
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-success mb-2">Hydration</span>
+              <p class="text-secondary small mb-1">Running</p>
+              <h3 class="card-title h5">FlowGrip Running Sipper</h3>
+              <p class="card-text">750 ml · BPA-free</p>
+              <div class="mt-auto"><span class="fw-bold">₹899</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-xl-3">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1676041669566-fead69bd7007?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="card-img-top img-fluid" alt="Everyday Performance Socks" loading="lazy">
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-success mb-2">Everyday gear</span>
+              <p class="text-secondary small mb-1">Running</p>
+              <h3 class="card-title h5">Everyday Performance Socks</h3>
+              <p class="card-text">Cushioned · Pack of 3</p>
+              <div class="mt-auto"><span class="fw-bold">₹799</span><span class="text-secondary text-decoration-line-through ms-2">₹999</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-xl-3">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1701859072683-3f09911513fb?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="card-img-top img-fluid" alt="Rapid Hydration Electrolytes" loading="lazy">
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-success mb-2">Fuel your run</span>
+              <p class="text-secondary small mb-1">Running</p>
+              <h3 class="card-title h5">Rapid Hydration Electrolytes</h3>
+              <p class="card-text">Lemon lime · 10 sachets</p>
+              <div class="mt-auto"><span class="fw-bold">₹499</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-xl-3">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1696688713460-de12ac76ebc6?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="card-img-top img-fluid" alt="Stride GPS Running Watch" loading="lazy">
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-success mb-2">Smart training</span>
+              <p class="text-secondary small mb-1">Running</p>
+              <h3 class="card-title h5">Stride GPS Running Watch</h3>
+              <p class="card-text">GPS · Heart rate · 7-day battery</p>
+              <div class="mt-auto"><span class="fw-bold">₹12,999</span><span class="text-secondary text-decoration-line-through ms-2">₹14,999</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-xl-3">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1770887752071-f03101c81bca?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="card-img-top img-fluid" alt="AeroLight Running Cap" loading="lazy">
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-success mb-2">Sun ready</span>
+              <p class="text-secondary small mb-1">Running</p>
+              <h3 class="card-title h5">AeroLight Running Cap</h3>
+              <p class="card-text">Breathable · Reflective trim</p>
+              <div class="mt-auto"><span class="fw-bold">₹999</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-xl-3">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1543255773-ad33ae7efd7e?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="card-img-top img-fluid" alt="TrailFlow Running Backpack" loading="lazy">
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-success mb-2">Trail ready</span>
+              <p class="text-secondary small mb-1">Running</p>
+              <h3 class="card-title h5">TrailFlow Running Backpack</h3>
+              <p class="card-text">8 L · Hydration compatible</p>
+              <div class="mt-auto"><span class="fw-bold">₹3,499</span><span class="text-secondary text-decoration-line-through ms-2">₹3,999</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-xl-3">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1770917278970-c9936178a8dd?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="card-img-top img-fluid" alt="NightBeam 500 Headlamp" loading="lazy">
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-success mb-2">Night running</span>
+              <p class="text-secondary small mb-1">Running</p>
+              <h3 class="card-title h5">NightBeam 500 Headlamp</h3>
+              <p class="card-text">500 lumens · Rechargeable</p>
+              <div class="mt-auto"><span class="fw-bold">₹2,299</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-xl-3">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1625834317364-b32c140fd360?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="card-img-top img-fluid" alt="CoreLock Training Sipper" loading="lazy">
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-success mb-2">Gym essential</span>
+              <p class="text-secondary small mb-1">Training</p>
+              <h3 class="card-title h5">CoreLock Training Sipper</h3>
+              <p class="card-text">900 ml · Leakproof shaker</p>
+              <div class="mt-auto"><span class="fw-bold">₹799</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-xl-3">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1588733162458-28da22719e51?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="card-img-top img-fluid" alt="HexPro Dumbbell Pair" loading="lazy">
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-success mb-2">Strength</span>
+              <p class="text-secondary small mb-1">Training</p>
+              <h3 class="card-title h5">HexPro Dumbbell Pair</h3>
+              <p class="card-text">5 kg each · Rubber coated</p>
+              <div class="mt-auto"><span class="fw-bold">₹2,999</span><span class="text-secondary text-decoration-line-through ms-2">₹3,499</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-xl-3">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1692506530242-c12d6c3ae2e2?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="card-img-top img-fluid" alt="Vault 35L Gym Bag" loading="lazy">
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-success mb-2">Pack &amp; go</span>
+              <p class="text-secondary small mb-1">Training</p>
+              <h3 class="card-title h5">Vault 35L Gym Bag</h3>
+              <p class="card-text">Shoe compartment · Water resistant</p>
+              <div class="mt-auto"><span class="fw-bold">₹2,499</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-xl-3">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="card-img-top img-fluid" alt="Metaflex Gym Shoes" loading="lazy">
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-success mb-2">Lift &amp; move</span>
+              <p class="text-secondary small mb-1">Training</p>
+              <h3 class="card-title h5">Metaflex Gym Shoes</h3>
+              <p class="card-text">Stable base · Flex forefoot</p>
+              <div class="mt-auto"><span class="fw-bold">₹5,999</span><span class="text-secondary text-decoration-line-through ms-2">₹6,999</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-xl-3">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1746796751590-a8c0f15d4900?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="card-img-top img-fluid" alt="FreshRep Gym Towel" loading="lazy">
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-success mb-2">Workout care</span>
+              <p class="text-secondary small mb-1">Training</p>
+              <h3 class="card-title h5">FreshRep Gym Towel</h3>
+              <p class="card-text">Microfibre · Quick dry</p>
+              <div class="mt-auto"><span class="fw-bold">₹599</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-xl-3">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1763004871583-4183d64096b1?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="card-img-top img-fluid" alt="GripBase Training Mat" loading="lazy">
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-success mb-2">Home gym</span>
+              <p class="text-secondary small mb-1">Training</p>
+              <h3 class="card-title h5">GripBase Training Mat</h3>
+              <p class="card-text">8 mm · Non-slip</p>
+              <div class="mt-auto"><span class="fw-bold">₹1,799</span><span class="text-secondary text-decoration-line-through ms-2">₹2,199</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-xl-3">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1659392890880-06c48d2d8839?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="card-img-top img-fluid" alt="DryMotion Gym T-Shirt" loading="lazy">
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-success mb-2">Daily training</span>
+              <p class="text-secondary small mb-1">Training</p>
+              <h3 class="card-title h5">DryMotion Gym T-Shirt</h3>
+              <p class="card-text">Sweat-wicking · Regular fit</p>
+              <div class="mt-auto"><span class="fw-bold">₹1,299</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-xl-3">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1614367674345-f414b2be3e5b?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" class="card-img-top img-fluid" alt="FlexForm Gym Lowers" loading="lazy">
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-success mb-2">All-day comfort</span>
+              <p class="text-secondary small mb-1">Training</p>
+              <h3 class="card-title h5">FlexForm Gym Lowers</h3>
+              <p class="card-text">Tapered fit · Stretch fabric</p>
+              <div class="mt-auto"><span class="fw-bold">₹1,999</span><span class="text-secondary text-decoration-line-through ms-2">₹2,499</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Campaign section -->
+    <section class="container-fluid bg-dark text-white py-5">
+      <div class="container text-center py-4">
+        <p class="text-uppercase fw-bold">THE GAME IS YOURS</p>
+        <h2 class="display-5 fw-bold">PLAY BOLD. GO FURTHER.</h2>
+        <p class="lead">Find your gear. Find your game. Make every move count.</p>
+        <a href="#products" class="btn btn-light btn-lg">EXPLORE THE COLLECTION</a>
+      </div>
+    </section>
+
+    <!-- Delivery information -->
+    <section class="container py-5">
+      <div class="row g-4 text-center">
+        <div class="col-12 col-md-4"><h3 class="h5 fw-bold">FREE DELIVERY</h3><p>On orders over ₹999</p></div>
+        <div class="col-12 col-md-4"><h3 class="h5 fw-bold">EASY RETURNS</h3><p>Simple returns on eligible products</p></div>
+        <div class="col-12 col-md-4"><h3 class="h5 fw-bold">MADE FOR EVERY PLAYER</h3><p>Gear for every game and every goal</p></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white py-4">
+    <div class="container text-center">
+      <h2 class="h4 fw-bold">SPORTIFY.</h2>
+      <p class="mb-1">PLAY BOLD. MOVE FREE.</p>
+      <p class="mb-0">© 2026 Sportify. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
